@@ -1,0 +1,13 @@
+
+{
+  "name": "mibotpro-root",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "cd frontend && npm install && npm run build",
+    "postinstall": "cd backend && npm install && npx prisma generate"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
